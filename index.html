@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #020617;
+    color: #e2e8f0;
+}
+
+header {
+    text-align: center;
+    padding: 2rem;
+}
+
+h1, h2 {
+    color: #22d3ee;
+    text-shadow: 0 0 10px #22d3ee;
+}
+
+section {
+    margin: 2rem;
+    padding: 2rem;
+    border-radius: 15px;
+    background: rgba(15, 23, 42, 0.7);
+    box-shadow: 0 0 20px rgba(34, 211, 238, 0.2);
+    transition: 0.3s;
+}
+
+section:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 30px rgba(34, 211, 238, 0.5);
+}
+
+.tag-box span {
+    display: inline-block;
+    padding: 8px 15px;
+    margin: 6px;
+    border-radius: 20px;
+    background: rgba(34, 211, 238, 0.15);
+    color: #22d3ee;
+    box-shadow: 0 0 10px #22d3ee;
+}
+
+pre {
+    background: black;
+    padding: 1rem;
+    border-radius: 10px;
+    color: #22c55e;
+    overflow-x: auto;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #22d3ee;
+    border-radius: 5px;
+    cursor: pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Your Name</h1>
+    <p>Java Developer | Problem Solver</p>
+</header>
+
+<section>
+    <h2>Languages Known</h2>
+    <div class="tag-box">
+        <span>Hindi</span>
+        <span>English</span>
+    </div>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <div class="tag-box">
+        <span>Java</span>
+        <span>C++</span>
+        <span>Python</span>
+        <span>C</span>
+    </div>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <p>Studied at New Prince College</p>
+    <p>Jerusalem Engineering College</p>
+    <p>CGPA: 7.5</p>
+</section>
+
+<section>
+    <h2>LeetCode Achievements</h2>
+    <p>Problems Solved: 150+</p>
+
+<pre>
+public int[] twoSum(int[] nums, int target) {
+    java.util.HashMap<Integer, Integer> map = new java.util.HashMap<>();
+
+    for (int i = 0; i < nums.length; i++) {
+        int complement = target - nums[i];
+
+        if (map.containsKey(complement)) {
+            return new int[]{map.get(complement), i};
+        }
+
+        map.put(nums[i], i);
+    }
+    return new int[]{};
+}
+</pre>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Email: your@email.com</p>
+    <p>GitHub: https://github.com/yourusername</p>
+</section>
+
+<footer>
+    <button onclick="showMsg()">Click Me</button>
+</footer>
+
+<script>
+function showMsg() {
+    alert("Welcome to my portfolio 🚀");
+}
+</script>
+
+</body>
+</html>
